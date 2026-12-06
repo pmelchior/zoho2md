@@ -1,0 +1,25 @@
+[project]
+name = "zoho2md"
+version = "0.1.0"
+description = "Convert Zoho Notebook ZNote exports to Obsidian Markdown and browser bookmarks"
+readme = "README.md"
+authors = [
+    { name = "Peter Melchior", email = "peter.m.melchior@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "beautifulsoup4>=4.12",
+    "markdownify>=1.1",
+]
+
+[project.scripts]
+zoho2md = "zoho2md:main"
+
+[build-system]
+requires = ["uv_build>=0.12.3,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

@@ -1,0 +1,9 @@
+# Private Zoho exports and generated output
+sources/
+out/
+
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+dist/
